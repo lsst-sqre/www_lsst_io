@@ -14,7 +14,7 @@ Technical stack
 - This site is built with Gatsby_ and React_.
 - The search experience is powered by Algolia_ and react-instantsearch_
 - Styling is done through styled-components_.
-- It's deployed on `LSST the Docs <https://sqr-006.lsst.io>`__.
+- It's deployed with Netlify_, which builds and publishes the ``main`` branch (see `netlify.toml <./netlify.toml>`__).
 - Searchable content is curated and ingested by Ook_, the Rubin Observatory librarian service.
   Ook ingests URLs/documents on-demand through a Kafka message queue on Roundtable_.
 
@@ -162,6 +162,7 @@ Here are the important files and directories:
 .. _Gatsby: https://www.gatsbyjs.org
 .. _React: https://reactjs.org
 .. _Algolia: https://www.algolia.com
+.. _Netlify: https://www.netlify.com
 .. _react-instantsearch: https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/react/
 .. _styled-components: https://styled-components.com
 .. _Ook: https://github.com/lsst-sqre/ook
